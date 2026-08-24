@@ -1,6 +1,7 @@
 import axios from 'axios';
 
-const REST_API_BASE_URL = 'http://localhost:8080/api/departments';
+const BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080';
+const REST_API_BASE_URL = `${BASE_URL}/api/departments`;
 
 export const listDepartments = () => axios.get(REST_API_BASE_URL);
 

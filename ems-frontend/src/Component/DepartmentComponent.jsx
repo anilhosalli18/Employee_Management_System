@@ -34,7 +34,7 @@ const DepartmentComponent = () => {
                     if (addToast) addToast('Department updated successfully!', 'success');
                     navigator('/departments');
                 }).catch(error => {
-                    if (addToast) addToast('Failed to update department', 'danger');
+                    if (addToast) addToast('Failed to update department. Name may already exist.', 'danger');
                     console.error(error);
                 });
             } else {
@@ -42,7 +42,7 @@ const DepartmentComponent = () => {
                     if (addToast) addToast('Department created successfully!', 'success');
                     navigator('/departments');
                 }).catch(error => {
-                    if (addToast) addToast('Failed to create department', 'danger');
+                    if (addToast) addToast(`Department '${departmentName}' already exists or server error.`, 'danger');
                     console.error(error);
                 });
             }
