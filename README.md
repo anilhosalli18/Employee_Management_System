@@ -12,6 +12,12 @@ A modern, full-stack enterprise **Employee & Department Management System** buil
 
 ---
 
+### 🎥 Live Application Preview
+
+![EMS Pro Demo](assets/demo.gif)
+
+---
+
 ## ✨ Features
 
 - **📊 Executive Analytics Dashboard**: Real-time KPI metrics (Headcount, Active Staff, Departments, Annual Payroll) with interactive **Recharts** (Department Headcount Bar Chart & Employment Status Donut Chart).
