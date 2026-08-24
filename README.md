@@ -4,6 +4,14 @@ A modern, full-stack enterprise **Employee & Department Management System** buil
 
 ---
 
+### 🌐 Live Production Application
+
+- 🚀 **Live Web App**: [https://ems-frontend-gjok.onrender.com](https://ems-frontend-gjok.onrender.com)
+- ⚡ **Live Backend REST API**: [https://ems-backend-1.onrender.com](https://ems-backend-1.onrender.com)
+- 🗄️ **Cloud Database**: Aiven Managed MySQL Database
+
+---
+
 ## ✨ Features
 
 - **📊 Executive Analytics Dashboard**: Real-time KPI metrics (Headcount, Active Staff, Departments, Annual Payroll) with interactive **Recharts** (Department Headcount Bar Chart & Employment Status Donut Chart).
